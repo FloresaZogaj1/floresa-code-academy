@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6ee">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Zgjidh kursin e programimit ose robotikës për fëmijën tënd dhe dërgo kërkesën për regjistrim në Floresa Code Academy në Malishevë.">
+<title>Floresa Code Academy · Kurse dhe regjistrime</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Kalo te përmbajtja</a>
+<header class="top"><div class="shell top-inner">
+<a class="brand" href="#" aria-label="Floresa Code Academy, ballina"><span class="brand-icon" aria-hidden="true">f<span>.</span></span><span>floresa<span class="brand-sub">CODE ACADEMY</span></span></a>
+<nav aria-label="Navigimi kryesor"><a href="#kurset">Kurset</a><a href="#projektet">Projektet</a><a href="#galeria">Galeria</a><a href="#akademia">Akademia</a><a href="#vranjevc">Vranjevc</a></nav>
+<button class="button dark header-action" type="button" data-apply>Regjistrohu</button>
+</div></header>
+<main id="main" class="shell">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy">
+<p class="mono location"><span aria-hidden="true"></span> Malishevë · 7–17 vjeç</p>
+<h1 id="hero-title">Kurse që ndezin <em>kureshtjen.</em></h1>
+<p>Programim, robotikë dhe teknologji për fëmijë. Zgjidh kursin dhe na dërgo kërkesën për regjistrim.</p>
+<div class="actions"><a class="button dark" href="#kurset">Shiko kurset</a><button class="button light" type="button" data-apply>Regjistro fëmijën</button></div>
+</div>
+<section class="hero-art showcase" aria-label="Teknologjitë dhe projektet e akademisë">
+  <div class="showcase-picker" role="group" aria-label="Zgjidh teknologjinë">
+    <button type="button" data-showcase="microbit" aria-pressed="false">micro:bit</button>
+    <button type="button" data-showcase="led" aria-pressed="false">LED</button>
+    <button type="button" data-showcase="tinkerbot" aria-pressed="true">TinkerBot</button>
+    <button type="button" data-showcase="arm" aria-pressed="false">Krahu robotik</button>
+    <button type="button" data-showcase="python" aria-pressed="false">Python</button>
+    <button type="button" data-showcase="scratch" aria-pressed="false">Scratch</button>
+    <button type="button" data-showcase="codeorg" aria-pressed="false">Code.org</button>
+    <button type="button" data-showcase="web" aria-pressed="false">Zhvillim web</button>
+  </div>
+  <div class="showcase-content" data-tone="blue">
+    <div class="showcase-visual" id="showcase-visual"><img src="assets/tinkerbot.webp" width="750" height="750" alt="Robot edukativ pranë një vije të zezë"></div>
+    <div class="showcase-caption" role="status" aria-atomic="true">
+      <h2 id="showcase-title">TinkerBot</h2>
+      <p id="showcase-description">Një robot me rrota dhe sensorë. E programojmë të ndjekë një vijë të zezë ose të shmangë pengesat.</p>
+    </div>
+  </div>
+</section>
+</section>
+
+<section id="vranjevc" class="section branch" aria-labelledby="branch-title">
+  <div class="branch-copy">
+    <p class="mono branch-location">DEGA E RE · PRISHTINË</p>
+    <h2 id="branch-title">Së shpejti në Vranjevc.</h2>
+    <p>Floresa Code Academy po vjen në lagjen tuaj. Fëmijët do të mësojnë duke krijuar lojëra, faqe web dhe projekte të tyre.</p>
+    <a class="button dark" href="https://wa.me/38349920892?text=P%C3%ABrsh%C3%ABndetje%21%20Jam%20i%2Fe%20interesuar%20p%C3%ABr%20kurset%20e%20Floresa%20Code%20Academy%20n%C3%AB%20Vranjevc.%20A%20mund%20t%C3%AB%20m%C3%AB%20njoftoni%20p%C3%ABr%20hapjen%20dhe%20grupet%20e%20para%3F">Shpreh interesim në WhatsApp</a>
+  </div>
+  <div class="branch-programs">
+    <h3>Kurset e planifikuara</h3>
+    <ul>
+      <li>HTML, CSS &amp; JavaScript</li>
+      <li>Python</li>
+      <li>Scratch</li>
+      <li>Dizajn grafik</li>
+      <li>Zhvillim web</li>
+      <li>Microsoft Office</li>
+    </ul>
+  </div>
+</section>
+
+<section id="kurset" class="section" aria-labelledby="courses-title">
+<div class="section-head"><div><h2 id="courses-title">Gjej kursin e duhur.</h2><p>Shiko çfarë krijon fëmija dhe filtro sipas moshës.</p></div><p class="fee mono"><strong>30 €</strong> / muaj</p></div>
+<div class="filters" role="group" aria-label="Filtro kurset sipas moshës">
+<button type="button" class="filter" data-age="all" aria-pressed="true">Të gjitha</button>
+<button type="button" class="filter" data-age="7" aria-pressed="false">7–10 vjeç</button>
+<button type="button" class="filter" data-age="11" aria-pressed="false">11–13 vjeç</button>
+<button type="button" class="filter" data-age="14" aria-pressed="false">14–17 vjeç</button>
+</div>
+<p class="sr-only" role="status" id="filter-status"></p>
+<div class="cards" id="course-list"></div>
+</section>
+
+<section id="projektet" class="section" aria-labelledby="projects-title">
+<div class="section-head"><div><h2 id="projects-title">Çka ndërtojmë në klasë?</h2><p>Tri ide nga projektet që zhvillojmë gjatë kurseve.</p></div></div>
+<div class="projects">
+<article><span class="mono">ARDUINO</span><h3>Sensori i distancës</h3><p>Matim sa larg është një objekt dhe programojmë një dritë që ndizet kur ai afrohet.</p></article>
+<article><span class="mono">PYTHON</span><h3>Gjeje numrin</h3><p>Krijojmë një lojë që tregon nëse numri yt është më i madh apo më i vogël se ai i fshehur.</p></article>
+<article><span class="mono">FRONTEND</span><h3>Faqja ime e parë</h3><p>Ndërtojmë një faqe me HTML e CSS dhe i shtojmë ndërveprime me JavaScript.</p></article>
+</div></section>
+
+<section id="galeria" class="section" aria-labelledby="gallery-title">
+  <div class="section-head"><div>
+    <h2 id="gallery-title">Nxënësit në punë.</h2>
+    <p>Nga ushtrimet e para të programimit te ndërtimi dhe testimi i robotëve.</p>
+  </div><button type="button" class="button light" data-gallery-upload="galeria" hidden>Shto foto</button></div>
+  <div class="gallery-grid" data-gallery-grid="galeria">
+    <figure class="photo-card photo-green">
+      <img src="assets/galeria/coding-focus.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Nxënës duke punuar me kod në laptop">
+      <figcaption>Programim në laptop</figcaption>
+    </figure>
+    <figure class="photo-card photo-pink">
+      <img src="assets/galeria/robotics-teamwork.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Dy nxënëse duke montuar pjesët e një projekti robotik">
+      <figcaption>Ndërtim në grup</figcaption>
+    </figure>
+    <figure class="photo-card photo-blue">
+      <img src="assets/galeria/robot-project.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Dy nxënës me modelin robotik të përfunduar">
+      <figcaption>Projekti robotik i përfunduar</figcaption>
+    </figure>
+    <figure class="photo-card photo-purple">
+      <img src="assets/galeria/codeorg-session.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Nxënës duke punuar me blloqe programimi në laptop">
+      <figcaption>Ushtrime në Code.org</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="ambienti" class="section" aria-labelledby="space-title">
+  <div class="photo-feature">
+  <div class="photo-feature-copy">
+    <p class="mono">MALISHEVË</p>
+    <h2 id="space-title">Brenda akademisë.</h2>
+    <p>Kështu duket një orë në klasën tonë. Nxënësit punojnë në laptopë dhe i provojnë projektet me ndihmën e instruktores.</p>
+    <a href="#akademia">Shiko adresën dhe kontaktin</a>
+    <button type="button" class="button light" data-gallery-upload="ambienti" hidden>Shto foto</button>
+  </div>
+  <img src="assets/galeria/classroom-session.webp" width="1200" height="799" loading="lazy" decoding="async" alt="Ora mësimore në akademi me nxënës në laptopë dhe instruktoren pranë tabelës" data-gallery-photo>
+  </div>
+  <div class="gallery-grid gallery-extra" data-gallery-grid="ambienti"></div>
+</section>
+
+<section id="certifikimet" class="section" aria-labelledby="certifications-title">
+  <div class="section-head"><div>
+    <h2 id="certifications-title">Certifikimet e nxënësve.</h2>
+    <p>Certifikatat dhe raportet e progresit dokumentojnë modulet e përfunduara dhe punën e nxënësve.</p>
+  </div><button type="button" class="button light" data-gallery-upload="certifikimet" hidden>Shto foto</button></div>
+  <div class="gallery-grid gallery-certifications" data-gallery-grid="certifikimet">
+    <figure class="photo-card photo-yellow">
+      <img src="assets/galeria/certificate-group.webp" width="1200" height="773" loading="lazy" decoding="async" alt="Një grup nxënësesh me certifikatat e tyre në fund të programit">
+      <figcaption>Certifikimi në grup</figcaption>
+    </figure>
+    <figure class="photo-card photo-pink">
+      <img src="assets/galeria/frontend-graduates.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="Dy nxënës me certifikata të Frontend Development pranë instruktores">
+      <figcaption>Përfundimi i programit Frontend Development</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="akademia" class="section academy" aria-labelledby="about-title">
+<div><p class="mono">FLORESA CODE ACADEMY · MALISHEVË</p><h2 id="about-title">Mësojmë duke krijuar.</h2><p>Fëmijët provojnë idetë e tyre, ndërtojnë projekte dhe i prezantojnë në grup. Na gjen në Rrugën Rilindja Kombëtare, në Malishevë.</p><a class="button dark" href="tel:+38349920892">Na telefono</a></div>
+<div class="faq"><h3>Pyetje të shpeshta</h3>
+<details><summary>A duhet të dijë programim fëmija?</summary><p>Programimi bazik dhe micro:bit janë pika të mira nisjeje për fëmijët që po e provojnë programimin për herë të parë.</p></details>
+<details><summary>Si e konfirmoj orarin?</summary><p>Dërgo kërkesën për kursin që të intereson. Me ekipin e akademisë mund t’i konfirmosh orarin dhe vendet e lira në WhatsApp.</p></details>
+<details><summary>Sa kushton kursi?</summary><p>Tarifa e publikuar nga akademia është 30 € në muaj.</p></details>
+<details><summary>A më duhet llogari për regjistrim?</summary><p>Jo. Plotëso formularin, pastaj dërgo mesazhin nga WhatsApp-i yt.</p></details>
+</div></section>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+<a class="brand" href="#"><span class="brand-icon" aria-hidden="true">f<span>.</span></span><span>floresa<span class="brand-sub">CODE ACADEMY</span></span></a>
+<div><strong>Malishevë</strong><br>Rruga Rilindja Kombëtare</div>
+<div><a href="tel:+38349920892">049 920 892</a><br><a href="https://www.instagram.com/floresacodeacademy/">Instagram</a></div>
+<button class="button yellow" type="button" data-apply>Regjistrohu</button>
+</div></footer>
+<nav class="mobile-nav" aria-label="Navigimi në telefon"><a href="#kurset">Kurset</a><a href="#projektet">Projektet</a><a href="#galeria">Galeria</a><button class="button dark" type="button" data-apply>Regjistrohu</button></nav>
+
+<dialog id="course-dialog" aria-labelledby="detail-title">
+<div class="dialog-top"><p class="mono">PROGRAMI</p><button class="close" type="button" data-close aria-label="Mbyll">×</button></div>
+<div id="course-detail"></div>
+</dialog>
+<dialog id="apply-dialog" aria-labelledby="apply-title">
+<div class="dialog-top"><p class="mono">KËRKESË PËR REGJISTRIM</p><button class="close" type="button" data-close aria-label="Mbyll">×</button></div>
+<ol id="steps" class="steps" aria-label="Hapat e formularit"><li>Kursi</li><li>Nxënësi</li><li>Prindi</li></ol>
+<form id="apply-form" novalidate>
+<h2 id="apply-title" tabindex="-1"></h2>
+<div data-panel="0"><label for="course">Cilin kurs e zgjedh?</label><select id="course" name="course" required><option value="">Zgjidh një kurs</option></select><p class="field-note mono">Malishevë · 30 € / muaj</p></div>
+<div data-panel="1" hidden><label for="student">Emri dhe mbiemri i fëmijës</label><input id="student" name="student" required maxlength="100" placeholder="p.sh. Arti Krasniqi"><label for="age">Mosha</label><select id="age" name="age" required><option value="">Zgjidh moshën</option></select></div>
+<div data-panel="2" hidden><label for="parent">Emri dhe mbiemri i prindit ose kujdestarit</label><input id="parent" name="parent" autocomplete="name" required maxlength="100"><label for="phone">Telefoni i prindit ose kujdestarit</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="049 000 000" required><p class="field-note">WhatsApp-i hapet me mesazhin gati. Dërgoje aty për t’ia përcjellë kërkesën akademisë.</p></div>
+<p id="selection" class="selection mono" hidden></p>
+<div class="form-actions"><button id="back" class="button light" type="button" hidden>Kthehu</button><button id="next" class="button dark" type="submit">Vazhdo</button></div>
+</form>
+</dialog>
+<dialog id="gallery-viewer" aria-labelledby="gallery-photo-title">
+  <div class="dialog-top"><h2 id="gallery-photo-title">Fotografia</h2><button class="close" type="button" data-close aria-label="Mbyll">×</button></div>
+  <img id="gallery-large-image" alt="">
+  <p id="gallery-photo-result" hidden></p>
+  <div class="gallery-viewer-actions">
+    <button class="button light" type="button" id="gallery-previous">E mëparshmja</button>
+    <span id="gallery-count" class="mono" aria-live="polite"></span>
+    <button class="button light" type="button" id="gallery-next">Tjetra</button>
+  </div>
+</dialog>
+
+<dialog id="gallery-editor" aria-labelledby="gallery-editor-title">
+  <div class="dialog-top"><h2 id="gallery-editor-title">Shto foto</h2><button class="close" type="button" aria-label="Mbyll">×</button></div>
+  <form id="gallery-upload-form">
+    <label for="gallery-files">Fotografitë</label>
+    <input id="gallery-files" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
+    <p class="field-note">Zgjidh deri në 10 foto njëherësh. Titulli dhe përshkrimi më poshtë vlejnë për të gjitha fotot e zgjedhura.</p>
+    <label for="gallery-caption">Titulli i fotove (opsional)</label>
+    <input id="gallery-caption" maxlength="90" placeholder="p.sh. Projekti i robotikës">
+    <div id="gallery-result-field">
+      <label for="gallery-result">Rezultati ose arritja (opsionale)</label>
+      <textarea id="gallery-result" maxlength="220" rows="3" placeholder="p.sh. Nxënësit ndërtuan dhe testuan robotin."></textarea>
+    </div>
+    <p id="gallery-upload-status" role="status" class="field-note"></p>
+    <div class="form-actions"><button class="button dark" type="submit">Ruaj fotot</button></div>
+  </form>
+</dialog>
+<noscript><p class="shell">Për regjistrim na kontakto në <a href="tel:+38349920892">049 920 892</a>.</p></noscript>
+</body>
+</html>

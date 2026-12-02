@@ -1,0 +1,9 @@
+{
+  "name": "floresa-code-academy",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs"
+  }
+}
