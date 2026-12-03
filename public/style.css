@@ -15,7 +15,7 @@ p{line-height:1.45}
 .top{border-bottom:var(--line)}
 .top-inner{min-height:82px;display:flex;justify-content:space-between;align-items:center;gap:24px}
 .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;font-size:2rem;line-height:.84;font-weight:800;letter-spacing:-.065em}
-.brand-icon{display:grid;place-content:center;background:var(--ink);color:var(--yellow);border-radius:13px;width:46px;height:46px;font-size:2.35rem;letter-spacing:-.06em;display:flex;align-items:center}
+.brand-logo{display:block;height:52px;width:auto;aspect-ratio:1;object-fit:contain}
 .brand-sub{display:block;font:600 .64rem/1.2 var(--mono);letter-spacing:.12em;margin-top:5px}
 .top nav{display:flex;gap:clamp(18px,3vw,50px)}
 .top nav a,.mobile-nav a{text-decoration:none;font-weight:750}
@@ -65,7 +65,7 @@ summary{font-weight:750;cursor:pointer}
 details p{margin-top:.4rem}
 .footer{background:var(--ink);color:white;margin-top:65px;padding:30px 0}
 .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.footer .brand-icon{background:var(--yellow);color:var(--ink)}
+.footer .brand{background:var(--paper);border-radius:14px;padding:4px}
 .footer .button{color:var(--ink)}
 .mobile-nav{display:none}
 dialog{margin:auto;width:min(100% - 26px,585px);max-height:calc(100dvh - 26px);overflow:auto;border:var(--line);border-radius:26px;padding:clamp(19px,4vw,31px);background:var(--paper);color:var(--ink);box-shadow:6px 7px 0 var(--ink)}
@@ -88,7 +88,7 @@ select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='ht
 #course-detail ul{padding-left:1.25rem;line-height:1.5}
 .detail-meta{margin:.65rem 0 1rem}
 @media(max-width:850px){.shell{width:calc(100% - 36px)}.hero-copy{padding:29px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.shell{width:calc(100% - 24px)}.top-inner{min-height:66px}.top nav,.header-action{display:none}.hero{grid-template-columns:1fr;gap:8px;margin-top:12px}.hero-copy,.hero-art{border-radius:22px}.hero-copy{padding:25px 21px}.section{margin-top:43px}.section-head{align-items:start;flex-wrap:wrap;gap:4px}.section-head p{margin-top:8px}.cards{gap:8px}.course{border-radius:16px}.card-art{min-height:90px}.glyph{min-width:65px;min-height:53px;font-size:1.8rem}.card-copy{padding:12px;gap:5px}.card-copy h3{font-size:1.3rem}.card-copy p:not(.mono){font-size:1rem}.card-copy .button{padding:.48rem .62rem;font-size:.93rem}.projects,.academy{grid-template-columns:1fr}.academy{gap:25px}.footer{margin-top:38px;padding-bottom:91px}.mobile-nav{display:flex;justify-content:space-around;align-items:center;gap:8px;background:var(--paper);border-top:var(--line);position:fixed;bottom:0;left:0;right:0;z-index:2;padding:6px 9px max(6px,env(safe-area-inset-bottom))}.mobile-nav .button{min-height:44px;padding:.55rem .85rem}.mobile-nav a{display:grid;place-items:center;min-height:44px;padding:0 .35rem}}
+@media(max-width:620px){.shell{width:calc(100% - 24px)}.top-inner{min-height:66px}.brand-logo{height:42px}.top nav,.header-action{display:none}.hero{grid-template-columns:1fr;gap:8px;margin-top:12px}.hero-copy,.hero-art{border-radius:22px}.hero-copy{padding:25px 21px}.section{margin-top:43px}.section-head{align-items:start;flex-wrap:wrap;gap:4px}.section-head p{margin-top:8px}.cards{gap:8px}.course{border-radius:16px}.card-art{min-height:90px}.glyph{min-width:65px;min-height:53px;font-size:1.8rem}.card-copy{padding:12px;gap:5px}.card-copy h3{font-size:1.3rem}.card-copy p:not(.mono){font-size:1rem}.card-copy .button{padding:.48rem .62rem;font-size:.93rem}.projects,.academy{grid-template-columns:1fr}.academy{gap:25px}.footer{margin-top:38px;padding-bottom:91px}.mobile-nav{display:flex;justify-content:space-around;align-items:center;gap:8px;background:var(--paper);border-top:var(--line);position:fixed;bottom:0;left:0;right:0;z-index:2;padding:6px 9px max(6px,env(safe-area-inset-bottom))}.mobile-nav .button{min-height:44px;padding:.55rem .85rem}.mobile-nav a{display:grid;place-items:center;min-height:44px;padding:0 .35rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 
 .showcase {
